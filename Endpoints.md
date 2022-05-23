@@ -1,5 +1,5 @@
 # Documentation Postman
-Il est possible d'obtenir la documentation générée par postman [ici](https://documenter.getpostman.com/view/21040685/UyxqAhZA).Cette option vous permettra d'ouvrir les requêtes sur l'application postman et ainsi de pouvoir les tester rapidement.
+Il est possible d'obtenir la documentation générée par postman [ici](https://documenter.getpostman.com/view/21040685/UyxqAhZA). Cette option vous permettra d'ouvrir les requêtes sur l'application postman et ainsi de pouvoir les tester rapidement.
 
 # Clients
 This section applies for clients endpoints.
