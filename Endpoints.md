@@ -216,5 +216,29 @@ Example  d'utilisation :
     "shall_expire_on": "2024-05-12T07:36:42.722Z"
 }
 ```
+---
+# Blockchains section
+This section applies for blockchains endpoints.
+
+## ``[GET]`` Found blockchain trasactions 
+
+```typescript
+//Method type : [GET]
+/blockchains/transactions/:id
+```
+
+> Return `Json` of every transactions made by an product id
+
+## ``[Get]`` Generate keys
+
+> Warning, this is an dev option ! More details [here](https://github.com/MathieuBurnat/api-client-bc/blob/8c6f7af862cd34a5e10ffc340d803258fd520f78/src/blockchains/adapters/bigchain.adapter.ts#L37).
+
+```typescript
+//Method type : [GET]
+/blockchains/generate-keys
+```
+
+> Return `Json` of a specify client by its `ID`.
+
 
 
