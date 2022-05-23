@@ -220,7 +220,7 @@ Example  d'utilisation :
 # Blockchains section
 This section applies for blockchains endpoints.
 
-## ``[GET]`` Found blockchain trasactions 
+## ``[GET]`` Found blockchain transactions
 
 ```typescript
 //Method type : [GET]
