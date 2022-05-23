@@ -129,3 +129,92 @@ qrcode: string;
 @IsNotEmpty()
 ownerId: string;
 ```
+
+---
+# Event
+
+## Create 
+This method allows you to create a new event.
+
+```typescript
+//Method type : [POST]
+/events/create
+```
+
+Non-nullable parameters :
+
+```typescript
+@IsNotEmpty()
+content: string;
+
+@IsNotEmpty()
+productId: string;
+
+@IsNotEmpty()
+eventTypeId: string;
+```
+
+## Create 
+This method allows you to create a new event.
+
+```typescript
+//Method type : [POST]
+/events/create
+```
+
+Non-nullable parameters :
+
+```typescript
+@IsNotEmpty()
+content: string;
+
+@IsNotEmpty()
+productId: string;
+
+@IsNotEmpty()
+eventTypeId: string;
+```
+
+## Create commercial event
+This method allows you to create a new event that oriented as commercial event.
+
+```typescript
+//Method type : [POST]
+/events/commercials/create
+```
+
+Non-nullable parameters :
+
+```typescript
+@IsNotEmpty()
+content: string;
+
+@IsNotEmpty()
+productId: string;
+
+@IsNotEmpty()
+eventTypeContent: string;
+
+@IsNotEmpty()
+action: Decimal;
+
+@IsNotEmpty()
+shall_expire_on: Date;
+```
+
+The two differences is the values `action` and `shall_expire_on`.
+
+``shall_expire_on`` is curently used to set an expiration date to the commercial event. Even if the event shall be immuable, an commercial event could be out dated.
+
+The `action` is generally an number (pourcentage), please read the action list that are provided by the ``eventTypeContent``.
+
+Example  d'utilisation :
+```json
+{
+    "content": "Votre garantie peut-être étendue de 20% !",
+    "productId": "cl39u8d0b0000rof1cxbkaeq4",
+    "eventTypeContent": "COMMERCIAL_WARRANTY_EXTENDED",
+    "action": 20,
+    "shall_expire_on": "2024-05-12T07:36:42.722Z"
+}
+```
