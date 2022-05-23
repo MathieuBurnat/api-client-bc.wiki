@@ -154,27 +154,6 @@ productId: string;
 eventTypeId: string;
 ```
 
-## Create 
-This method allows you to create a new event.
-
-```typescript
-//Method type : [POST]
-/events/create
-```
-
-Non-nullable parameters :
-
-```typescript
-@IsNotEmpty()
-content: string;
-
-@IsNotEmpty()
-productId: string;
-
-@IsNotEmpty()
-eventTypeId: string;
-```
-
 ## Create commercial event
 This method allows you to create a new event that oriented as commercial event.
 
