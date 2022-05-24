@@ -208,7 +208,7 @@ The two differences is the values `action` and `shall_expire_on`.
 
 ``shall_expire_on`` is curently used to set an expiration date to the commercial event. Even if the event shall be immuable, an commercial event could be out dated.
 
-The `action` is generally an number (pourcentage), please read the action list that are provided by the ``eventTypeContent``.
+The `action` is generally an number (pourcentage), please read the [action list](https://github.com/MathieuBurnat/api-client-bc/wiki/Events-type-(eventTypeContent)) that are provided by the ``eventTypeContent``.
 
 Example  d'utilisation :
 ```json
