@@ -210,7 +210,7 @@ The two differences is the values `action` and `shall_expire_on`.
 
 The `action` is generally an number (pourcentage), please read the [action list](https://github.com/MathieuBurnat/api-client-bc/wiki/Events-type-(eventTypeContent)) that are provided by the ``eventTypeContent``.
 
-Example  d'utilisation :
+Example :
 ```json
 {
     "content": "Votre garantie peut-être étendue de 20% !",
