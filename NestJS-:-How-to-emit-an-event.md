@@ -5,11 +5,24 @@ Before to trigger an event, we suggest you to read this article : [NestJs Event 
 
 For example, after the creation of a product, line bellow is used:
 ```js
-    this.eventEmitter.emit('product.created', product);
+this.eventEmitter.emit('product.created', product);
 ```
 This emit `product.created`, it means than a product has been created.
 
-## Event type
+## Event emited type
 
 
-https://github.com/MathieuBurnat/api-client-bc/blob/master/src/events/listeners/product.listener.ts
+
+| Type | Describe | Note |
+| -------- | -------- | -------- |
+| product.created | A product has been created ||
+| product.retrieve | A product has been retrieved by someone ||
+| product.warranty.extend | An produduct's warranty has been extended ||
+| product.status.update | A product's status has been updated ||
+| commercial.event | A commercial event has been emited | |
+
+# Listener
+
+[The listener](https://github.com/MathieuBurnat/api-client-bc/blob/master/src/events/listeners/product.listener.ts) will read the event emited and create an event on the database and the blockchain. This event shall have an [event type](https://github.com/MathieuBurnat/api-client-bc/wiki/Events-type-(eventTypeContent))
+
+You may have seen than an `event type` and an `event emited type` have common name. It's because the `event emited type` will trigger the creation of an event that contains an ``event`` and a ``product`` object with an `event type`. 
