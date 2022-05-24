@@ -25,4 +25,18 @@ This emit `product.created`, it means than a product has been created.
 
 [The listener](https://github.com/MathieuBurnat/api-client-bc/blob/master/src/events/listeners/product.listener.ts) will read the event emited and create an event on the database and the blockchain. This event shall have an [event type](https://github.com/MathieuBurnat/api-client-bc/wiki/Events-type-(eventTypeContent))
 
+Example :
+```js  
+//Handle and process on created
+@OnEvent('product.created')
+handleCreatedEvent(product) {
+const event = {
+  content: 'A product has been created',
+  type: 'PRODUCT_CREATED',
+};
+this.saveEventOnDataBase(event, product);
+this.saveEventOnBlockchain(event, product);
+}
+```
+
 You may have seen than an `event type` and an `event emited type` have common name. It's because the `event emited type` will trigger the creation of an event that contains an ``event`` and a ``product`` object with an `event type`. 
