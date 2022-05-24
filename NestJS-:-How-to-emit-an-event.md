@@ -39,4 +39,4 @@ this.saveEventOnBlockchain(event, product);
 }
 ```
 
-You may have seen than an `event type` and an `event emited type` have common name. It's because the `event emited type` will trigger the creation of an event that contains an ``event`` and a ``product`` object with an `event type`. 
+You may have seen than an `event type` and an `event emited type` have common name. It's because the `event emited type` will trigger the creation of an event that contains an ``event`` and a ``product`` object. 
