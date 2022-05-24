@@ -17,7 +17,7 @@ This emit `product.created`, it means than a product has been created.
 | -------- | -------- | -------- |
 | product.created | A product has been created ||
 | product.retrieve | A product has been retrieved by someone ||
-| product.warranty.extend | An produduct's warranty has been extended ||
+| product.warranty.extend | An product's warranty has been extended ||
 | product.status.update | A product's status has been updated ||
 | commercial.event | A commercial event has been emited | |
 
