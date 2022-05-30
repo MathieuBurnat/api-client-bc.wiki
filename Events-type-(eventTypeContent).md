@@ -9,3 +9,5 @@ An event always uses the variable `eventTypeContent`, you can find the list of t
 |UNDER_REPAIR |  The product's status is under repear |
 |OUT |  The product's status is out | It actually means that the product is dead. (Last state).
 |COMMERCIAL_WARRANTY_EXTENDED | An provider offered an possibility to extend an product's warranty | If the client accept, an new event `PRODUCT_WARRANTY_EXTENTED` will be created.
+
+Commercial events shall always have the tag `COMMERCIAL_`, it means than the event if an commercial proposition.
