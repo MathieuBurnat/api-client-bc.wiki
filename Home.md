@@ -1,6 +1,6 @@
 # Usefull Links
 
-## Main Project - API (<--You're here)
+## Main Project - API (<--You are here)
 NestJs API
 1. [Repos](https://github.com/MathieuBurnat/api-client-bc) (api-client-bc)
 2. Api's [issues](https://github.com/MathieuBurnat/api-client-bc/issues)
