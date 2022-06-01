@@ -1,1 +1,16 @@
-Welcome to the api-client-bc wiki!
+# Usefull Links
+
+## Main Project - API (<--You're here)
+NestJs API
+1. [Repos](https://github.com/MathieuBurnat/api-client-bc) (api-client-bc)
+2. Api's [issues](https://github.com/MathieuBurnat/api-client-bc/issues)
+3. Api's [project management](https://github.com/MathieuBurnat/api-client-bc/projects/1)
+
+
+## Rosae (Website oriented End-User)
+Website made with Vue3 and Vite.
+It's oriented end-user to use the api graphically and to play with different possibilities.
+
+1. [Repos](https://github.com/MathieuBurnat/rosae) (Rosae)
+2. [Issues](https://github.com/MathieuBurnat/rosae/issues)
+3. Rosae's [project management](https://github.com/MathieuBurnat/api-client-bc/projects/2)
