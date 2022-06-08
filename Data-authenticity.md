@@ -39,7 +39,7 @@ In the case of an approuved public key, the tag `certified = true` will be throw
 }
 ```
 
-### Uncertified | corropted value
+### Uncertified | Corrupted value
 ```json
 {
     "id": "cl45o0ij000197wwkha048z8q",
