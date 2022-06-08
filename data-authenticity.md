@@ -14,3 +14,45 @@ if (JSON.stringify(a) === JSON.stringify(b)) {
 }
 ```
 
+If the objects are equals, the creator's `public_key` of the event will be recovered. We use handy methods like `getAssets()` and `getTransactions()` to recover it.
+
+Ultimately, the `public_key` will be test with the method `CertifyPublicKey()`.
+In the case of an approuved public key, the tag `certified = true` will be thrown.
+
+## Example
+
+### Certified value
+```json
+{
+    "id": "cl45o0ij000197wwkha048z8q",
+    "content": "A product has been created",
+    "createdAt": "2022-06-08T14:07:21.036Z",
+    "productId": "cl45o0i6s00097wwk1qrj8feg",
+    "eventTypeId": "cl440e96v0003zowk9zypp237",
+    "eventCommercialId": null,
+    "eventType": {
+        "id": "cl440e96v0003zowk9zypp237",
+        "content": "PRODUCT_CREATED",
+        "slug": "Created"
+    },
+    "certified": true
+}
+```
+
+### Uncertified | corropted value
+```json
+{
+    "id": "cl45o0ij000197wwkha048z8q",
+    "content": "A product has been created",
+    "createdAt": "2022-06-08T14:07:21.036Z",
+    "productId": "cl45o0i6s00097wwk1qrj8feg",
+    "eventTypeId": "cl440e96v0003zowk9zypp237",
+    "eventCommercialId": null,
+    "eventType": {
+        "id": "cl440e96v0003zowk9zypp237",
+        "content": "PRODUCT_CREATED",
+        "slug": "Created"
+    },
+    "certified": false
+}
+```
