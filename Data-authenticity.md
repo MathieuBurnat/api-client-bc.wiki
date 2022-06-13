@@ -11,7 +11,7 @@ if (JSON.stringify(a) === JSON.stringify(b)) {
 }
 ```
 
-If the objects are equal, the creator's `public_key` of the event will be recovered. We use handy methods like `getAssets()` and `getTransactions()` to recover it.
+If the objects are equal, the creator's `public_key` of the event will be recovered. For that, we use handy methods like `getAssets()` and `getTransactions()` to recover it.
 
 Ultimately, the `public_key` will be test with the method `CertifyPublicKey()`.
 In the case of an approuved public key, the tag `certified = true` will be thrown within the `event` object.
