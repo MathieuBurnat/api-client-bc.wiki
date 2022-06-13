@@ -7,9 +7,9 @@ NestJs API
 3. Api's [project management](https://github.com/MathieuBurnat/api-client-bc/projects/1)
 
 
-## Rosae (Website oriented End-User)
+## Rosae (Website)
 Website made with Vue3 and Vite.
-It's oriented end-user to use the api graphically and to play with different possibilities.
+It's oriented end-user to use the api graphically and to play with different possibilities that the API provides.
 
 1. [Repos](https://github.com/MathieuBurnat/rosae) (Rosae)
 2. [Issues](https://github.com/MathieuBurnat/rosae/issues)
