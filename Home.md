@@ -2,7 +2,7 @@ Welcome to the wiki section of the API `api-client-bc`.
 
 I recommand you to have a look around on this page : [Get Started](https://github.com/MathieuBurnat/api-client-bc/wiki/Get-Started).
 
-I also written the `Usefull links` chapter that will help you to find the ressource that you may need.
+I also written the [usefull links](https://github.com/MathieuBurnat/api-client-bc/wiki#usefull-links) chapter that will help you to find the ressource that you may need.
 
 # Usefull Links
 
