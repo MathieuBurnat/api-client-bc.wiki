@@ -12,4 +12,4 @@ An event always uses the variable `eventTypeContent`, you can find the list of t
 |COMMERCIAL_DISCOUNT_COUPON | A provider offered a discout coupon ||
 
 
-Commercial events shall always have the tag `COMMERCIAL_`, it means than the event if an commercial offer.
+Commercial events shall always have the tag `COMMERCIAL_`, it means than the event is an commercial offer.
