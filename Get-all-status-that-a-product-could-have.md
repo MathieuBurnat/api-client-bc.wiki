@@ -1,4 +1,0 @@
-Endpoint
-```
-/products/status/
-```
