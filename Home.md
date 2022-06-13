@@ -1,7 +1,7 @@
 # Homepage
 Welcome to the wiki section of the API `api-client-bc`.
 
-I recommand you to have a look around on this page : Get Started.
+I recommand you to have a look around on this page : [Get Started](https://github.com/MathieuBurnat/api-client-bc/wiki/Get-Started).
 
 
 # Usefull Links
