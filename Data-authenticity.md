@@ -53,3 +53,12 @@ In the case of an approuved public key, the tag `certified = true` will be throw
     "certified": false
 }
 ```
+## How to certify an entity
+To certify an entity, the public key of the entity need to be found.
+After that you could call out the endpoint bellow :
+> /blockchains/certify/public-key/:publickey
+
+Products and events own the field `certifiedBy` that returns the public key of the `certifiedEntity`.
+
+
+
