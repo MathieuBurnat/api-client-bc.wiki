@@ -11,3 +11,6 @@ When an [event listener is triggerd](https://github.com/MathieuBurnat/api-client
 
 After that our system could certify if an ``element`` or ``entity`` is valid. You can read more about here : [Data-authenticity](https://github.com/MathieuBurnat/api-client-bc/wiki/Data-authenticity
 ).
+
+# Endpoints documentation
+You can access to the endpoints documentation [here](https://github.com/MathieuBurnat/api-client-bc/wiki/Endpoints).
