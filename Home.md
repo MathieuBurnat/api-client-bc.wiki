@@ -1,3 +1,7 @@
+# Homepage
+Welcome to the wiki section of the API `api-client-bc`.
+
+
 # Usefull Links
 
 ## Main Project - API (<--You are here)
