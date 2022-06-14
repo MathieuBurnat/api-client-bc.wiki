@@ -1,6 +1,6 @@
 # Seeder
 When the command `npx prisma db seed` is executed, the database will be seeded.
-Seeds concerns two categories : 
+Seeders concerns two categories : 
 - Product Types
 - Event Types
 ## Product Types
