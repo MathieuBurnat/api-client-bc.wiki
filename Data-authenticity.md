@@ -1,20 +1,20 @@
 # How the event's certification is carried out
 
 ## Verification key points
-The method `verifyEvents(id)` will verify if the event's products within the blockchain are the same than the event's within our database.
+The method `verifyEvents(id)` will verify if the product's events within the blockchain are the same than those within our database.
 
-To compare it, we use `JSON.stringify` like :
+To compare them, we use `JSON.stringify` like :
 ```ts
 if (JSON.stringify(a) === JSON.stringify(b)) {
   console.log('✅ objects are equal');
-          ....
+          ....0
 }
 ```
 
-If the objects are equal, the creator's `public_key` of the event will be recovered. For that, we use handy methods like `getAssets()` and `getTransactions()` to recover it.
+If the objects are equal, the creator's `public_key` of the event will be recovered. For that, we use handy methods like `getAssets()` and `getTransactions()`.
 
-Ultimately, the `public_key` will be test with the method `CertifyPublicKey()`.
-In the case of an approuved public key, the tag `certified = true` will be thrown within the `event` object.
+Ultimately, the `public_key` will be tested with the method `CertifyPublicKey()`.
+If the public key is approved, the tag `certified = true` will be thrown within the `event` object.
 
 ## Example
 
@@ -54,11 +54,8 @@ In the case of an approuved public key, the tag `certified = true` will be throw
 }
 ```
 ## How to certify an entity
-To certify an entity, the public key of the entity need to be found.
+To certify an entity, its public key needs to be found.
 After that you could call out the endpoint bellow :
 > /blockchains/certify/public-key/:publickey
 
 Products and events own the field `certifiedBy` that returns the public key of the `certifiedEntity`.
-
-
-
