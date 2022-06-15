@@ -6,7 +6,7 @@ It's simple, the current object `Ed25519` object of `Bigchaindb-driver` doesn't 
 
 This could be a problem if you want to be sure than a transaction's created by a specific `public key`.
 
-In depth, the algorithm `Ed25519` by nature provides the ability of extracting the `origin public key` of a `private key`. Thus it's theoretically possible to certify if a `public key`.
+In depth, by nature the algorithm `Ed25519` provides the ability of extracting the `origin public key` of a `private key`. Thus it's theoretically possible to certify if a `public key`.
 
 
 In our case, the API wants to certify if a ``public key`` corresponds to a private key before the creation of a `transaction`. The `transaction` will provided certied elements. If the `original public key` is corrupted by a fake `public key`, every element in the transaction could be also corrupted !
