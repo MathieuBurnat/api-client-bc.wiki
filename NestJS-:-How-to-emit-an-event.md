@@ -1,13 +1,13 @@
-Before to trigger an event, we suggest you to read this article : [NestJs Event - Event Emitter package](https://docs.nestjs.com/techniques/events).
+Before triggering an event, we suggest you read this article : [NestJs Event - Event Emitter package](https://docs.nestjs.com/techniques/events).
 
 # Emit
-[EventEmitter2](https://github.com/EventEmitter2/EventEmitter2) is used to emit and listening an event. It's possible to see code production samples inside the [products.service.ts](https://github.com/MathieuBurnat/api-client-bc/blob/master/src/products/products.service.ts).
+[EventEmitter2](https://github.com/EventEmitter2/EventEmitter2) is used to emit and listen to an event. It's possible to see code production samples inside the [products.service.ts](https://github.com/MathieuBurnat/api-client-bc/blob/master/src/products/products.service.ts).
 
 For example, after the creation of a product, the line bellow is used:
 ```js
 this.eventEmitter.emit('product.created', product);
 ```
-This emit `product.created`, it means than a product has been created.
+This emit `product.created` means than a product has been created.
 
 ## Event emited type
 
@@ -23,7 +23,7 @@ This emit `product.created`, it means than a product has been created.
 
 # Listener
 
-[The listener](https://github.com/MathieuBurnat/api-client-bc/blob/master/src/events/listeners/product.listener.ts) will read the event emited and create an event on the database and the blockchain. This event shall have an [event type](https://github.com/MathieuBurnat/api-client-bc/wiki/Events-type-(eventTypeContent))
+[The listener](https://github.com/MathieuBurnat/api-client-bc/blob/master/src/events/listeners/product.listener.ts) will read the event emited and create an `event object` on the database and the blockchain. This event will have an [event type](https://github.com/MathieuBurnat/api-client-bc/wiki/Events-type-(eventTypeContent))
 
 Example :
 ```js  
@@ -39,4 +39,4 @@ this.saveEventOnBlockchain(event, product);
 }
 ```
 
-You may have seen than an `event type` and an `event emited type` have common name. It's because the `event emited type` will trigger the creation of an event that contains an ``event`` and a ``product`` object. 
+You may have noticed that an `event type` and an `event emited type` have common names. It's because the `event emited type` will trigger the creation of an event that contains an ``event`` and a ``product`` object. 
