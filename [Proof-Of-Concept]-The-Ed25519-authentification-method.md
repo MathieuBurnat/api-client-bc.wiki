@@ -4,7 +4,7 @@ You may ask..
 
 It's simple, the current object `Ed25519` object of `Bigchaindb-driver` doesn't allows to **certify** if the ``public key`` is owned by a specific ``private key``.
 
-This could be a problem if you want to be sure than a transaction's created by a specific `public key`... Well, how to certify that ?
+This could be a problem if you want to be sure than a transaction's created by a specific `public key`.
 
 In depth, the algorithm `Ed25519` by nature provides the ability of extracting the `origin public key` of a `private key`. Thus it's theoretically possible to certify if a `public key`.
 
