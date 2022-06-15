@@ -12,6 +12,9 @@ In depth, by nature the algorithm `Ed25519` provides the ability of extracting t
 In our case, the API wants to certify if a ``public key`` corresponds to a private key before the creation of a `transaction`. The `transaction` will provided certied elements. If the `original public key` is corrupted by a fake `public key`, every element in the transaction could be also corrupted !
 
 ```js
+import * as ed from '@noble/ed25519';
+import { encode, decode } from 'bs58';
+
 // New POC !!
 async proofOfConcept() {
   // Generate random private key
