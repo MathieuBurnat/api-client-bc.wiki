@@ -1,6 +1,6 @@
  Note : Here we don't verify the elements of the transaction but the transaction itself.
 ```js
-// Generate an ed25519 keypair
+// New POC !!
 async proofOfConcept() {
   // Generate random private key
   const privateKey = ed.utils.randomPrivateKey();
