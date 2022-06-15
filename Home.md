@@ -1,4 +1,3 @@
-# Home
 Welcome to the wiki section of the API `api-client-bc`.
 
 I suggest that you take a look around on this page : [Get Started](https://github.com/MathieuBurnat/api-client-bc/wiki/Get-Started).
