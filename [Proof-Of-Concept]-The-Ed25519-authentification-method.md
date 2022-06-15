@@ -1,4 +1,12 @@
- Note : Here we don't verify the elements of the transaction but the transaction itself.
+I have chosen to create my own Ed25519 authentification method.
+
+> Why ?
+
+Because the current object `Ed25519` doesn't allows to verify if the public key is owned by a specific private key.
+This could be a problem to be sure than a transaction itself has been created by an specific client.
+
+Note : Here we don't verify the elements of the transaction but the transaction itself.
+
 ```js
 // New POC !!
 async proofOfConcept() {
