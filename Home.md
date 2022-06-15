@@ -1,8 +1,9 @@
+# Home
 Welcome to the wiki section of the API `api-client-bc`.
 
-I recommand you to have a look around on this page : [Get Started](https://github.com/MathieuBurnat/api-client-bc/wiki/Get-Started).
+I suggest that you take a look around on this page : [Get Started](https://github.com/MathieuBurnat/api-client-bc/wiki/Get-Started).
 
-I also written the [usefull links](https://github.com/MathieuBurnat/api-client-bc/wiki#usefull-links) chapter that will help you to find the ressource that you may need.
+I also wrote this [usefull links](https://github.com/MathieuBurnat/api-client-bc/wiki#usefull-links) chapter that will help you finding the ressources you may need.
 
 # Usefull Links
 
@@ -15,7 +16,7 @@ NestJs API
 
 ## Rosae (Website)
 Website made with Vue3 and Vite.
-It's oriented end-user to use the api graphically and to play with different possibilities that the API provides.
+It's end-user oriented in order to use the api graphically and to play with different possibilities that the API provides.
 
 1. [Repos](https://github.com/MathieuBurnat/rosae) (Rosae)
 2. [Issues](https://github.com/MathieuBurnat/rosae/issues)
